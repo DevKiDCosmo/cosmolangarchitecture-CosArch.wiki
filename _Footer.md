@@ -1,1 +1,1 @@
-For more information don't ask. Read only!!! If you have question ask by duy.schlitz@gmail.com with Subject `FQA Cosmo Arch Project`.
+For more information don't ask. Read only!!! If you have question ask by duynamschlitzbusiness@gmail.com with Subject `FQA Cosmo Arch Project`.
